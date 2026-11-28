@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. Cite the experimental dataset separately using DOI 10.5281/zenodo.24621048."
+title: "Repairability and r-Localness of Closed Knight's Tours: Computational Implementation"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Ibragimov
+    given-names: Javahirbek
+license: MIT
+keywords:
+  - graph theory
+  - knight's tour
+  - Hamiltonian cycles
+  - local repair
+  - combinatorial optimization
+  - integer linear programming
